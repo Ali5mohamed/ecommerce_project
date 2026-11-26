@@ -1,0 +1,992 @@
+{% load static %}
+
+
+{% block content %}
+<!-- header start -->
+    <header class="header layout">
+        <div class="header-flex layout-flex">
+
+            <!-- header logo and menu -->
+            <div class="logo-menu">
+                <!-- menu start -->
+                <div class="menu-sidebar-container sidebar-containers">
+                    <button class="menu-btn sidebar-btn">
+                        <svg width="31" height="31" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11H25.26M9 17.25H25.26M9 23.5H25.26" stroke="black" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <!-- menu sidebar start -->
+                    <div class="menu-sidebar sidebar">
+                        <div class="sidebar-header">
+                            <div class="sidebar-header-title">Menu</div>
+                            <div class="sidebar-header-col">
+                                <button class="sidebar-close-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="27">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- menu sidebar grid start -->
+                        <div class="menu-sidebar-grid">
+                            <div class="menu-dropdown">
+                                <button class="menu-dropdown-btn menu-dropdown-category-btn">
+                                    <span>
+                                        <span class="menu-dropdown-category-svg">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+                                                <path fill="currentColor"
+                                                    d="M104 44H56a12 12 0 0 0-12 12v48a12 12 0 0 0 12 12h48a12 12 0 0 0 12-12V56a12 12 0 0 0-12-12m4 60a4 4 0 0 1-4 4H56a4 4 0 0 1-4-4V56a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4Zm92-60h-48a12 12 0 0 0-12 12v48a12 12 0 0 0 12 12h48a12 12 0 0 0 12-12V56a12 12 0 0 0-12-12m4 60a4 4 0 0 1-4 4h-48a4 4 0 0 1-4-4V56a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4Zm-100 36H56a12 12 0 0 0-12 12v48a12 12 0 0 0 12 12h48a12 12 0 0 0 12-12v-48a12 12 0 0 0-12-12m4 60a4 4 0 0 1-4 4H56a4 4 0 0 1-4-4v-48a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4Zm92-60h-48a12 12 0 0 0-12 12v48a12 12 0 0 0 12 12h48a12 12 0 0 0 12-12v-48a12 12 0 0 0-12-12m4 60a4 4 0 0 1-4 4h-48a4 4 0 0 1-4-4v-48a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4Z"
+                                                    stroke-width="3.5" stroke="currentColor" />
+                                            </svg>
+                                        </span>
+                                        <span>Categories</span>
+                                    </span>
+                                    <span class="arrow">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                            </path>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="menu-dropdown-menu opacity-a1s">
+                                    <div class="menu-dropdown-menu-flex">
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-title">Electronics</div>
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Smartphones</a>
+                                                <a href="./pages/categoryPage.html">Laptops</a>
+                                                <a href="./pages/categoryPage.html">Smart Devices</a>
+                                                <a href="./pages/categoryPage.html">Audio</a>
+                                            </div>
+                                        </div>
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-title">Fashion</div>
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Casual Wear</a>
+                                                <a href="./pages/categoryPage.html">Work Office</a>
+                                                <a href="./pages/categoryPage.html">Party Evening</a>
+                                                <a href="./pages/categoryPage.html">Sportswear</a>
+                                            </div>
+                                        </div>
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-title">Beauty & health</div>
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Skincare</a>
+                                                <a href="./pages/categoryPage.html">Makeup</a>
+                                                <a href="./pages/categoryPage.html">Haircut</a>
+                                                <a href="./pages/categoryPage.html">Fragrances</a>
+                                            </div>
+                                        </div>
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-title">Home & living</div>
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Modern & Contemporary</a>
+                                                <a href="./pages/categoryPage.html">Farmhouse & Rustic</a>
+                                                <a href="./pages/categoryPage.html">Bohemian & Eclectic</a>
+                                                <a href="./pages/categoryPage.html">Minimalist & Scandinavian</a>
+                                            </div>
+                                        </div>
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-title">Fitness & sports</div>
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Workout Apparel</a>
+                                                <a href="./pages/categoryPage.html">Footwear & Sneakers</a>
+                                                <a href="./pages/categoryPage.html">Seasonal Wear</a>
+                                                <a href="./pages/categoryPage.html">Compression Gear</a>
+                                            </div>
+                                        </div>
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-title">Tools</div>
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Measuring Tools</a>
+                                                <a href="./pages/categoryPage.html">Hand Tools</a>
+                                                <a href="./pages/categoryPage.html">Power Tools</a>
+                                                <a href="./pages/categoryPage.html">Safety Tools</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-dropdown">
+                                <a href="./index.html" class="menu-dropdown-btn">
+                                    <span>Home</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                            <div class="menu-dropdown">
+                                <button class="menu-dropdown-btn">
+                                    <span>Shop</span>
+                                    <span class="arrow">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                            </path>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="menu-dropdown-menu opacity-a1s">
+                                    <div class="menu-dropdown-menu-flex">
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/categoryPage.html">Categories Page</a>
+                                                <a href="./pages/product.html">Product Page</a>
+                                                <a href="./pages/cartPage.html">Shopping Cart</a>
+                                                <a href="./pages/wishlistPage.html">Wishlist</a>
+                                                <a href="./pages/deliveryInfo.html">Delivery Info</a>
+                                                <a href="./pages/payment.html">Payment</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-dropdown">
+                                <button class="menu-dropdown-btn">
+                                    <span>Supports</span>
+                                    <span class="arrow">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                            </path>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="menu-dropdown-menu opacity-a1s">
+                                    <div class="menu-dropdown-menu-flex">
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/about.html">About Page</a>
+                                                <a href="./pages/contact.html">Contact Page</a>
+                                                <a href="./pages/blog.html">Blog Page</a>
+                                                <a href="./pages/help.html">Help center Page</a>
+                                                <a href="./pages/termsAndConditions.html">T & C</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-dropdown">
+                                <button class="menu-dropdown-btn">
+                                    <span>Pages</span>
+                                    <span class="arrow">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                            </path>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="menu-dropdown-menu opacity-a1s">
+                                    <div class="menu-dropdown-menu-flex">
+                                        <div class="menu-dropdown-menu-items">
+                                            <div class="menu-dropdown-menu-item-links">
+                                                <a href="./pages/auth.html">Auth Page</a>
+                                                <a href="./pages/404.html">404 Page</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- menu sidebar grid end -->
+                    </div>
+                    <!-- menu sidebar end -->
+                    <div class="sidebar-overlay"></div>
+                </div>
+                <!-- menu end -->
+                <a href="./index.html" class="logo opacity-a1">LSTORE.</a>
+            </div>
+
+            <!-- header navbar -->
+            <nav class="navbar">
+                <div class="navbar-item opacity-a1s">
+                    <a href="./index.html" class="navbar-btn navbar-link-btn">
+                        <span>Home</span>
+                    </a>
+                </div>
+                <div class="navbar-item underline-hover-parent opacity-a1s">
+                    <div class="dropdown">
+                        <div class="dropdown-overlay"></div>
+                        <button class="dropdown-btn navbar-btn">
+                            <span class="underline-hover">Categories</span>
+                            <span class="arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                    </path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="dropdown-menu Categories-dropdown-menu">
+                            <div class="dropdown-col">
+                                <div class="dropdown-col-title">Electronics</div>
+                                <div class="dropdown-subItems-group">
+                                    <a href="./pages/categoryPage.html">Smartphone</a>
+                                    <a href="./pages/categoryPage.html">Laptops</a>
+                                    <a href="./pages/categoryPage.html">Smart Devices</a>
+                                    <a href="./pages/categoryPage.html">Audio</a>
+                                </div>
+                            </div>
+                            <div class="dropdown-col">
+                                <div class="dropdown-col-title">Fashion</div>
+                                <div class="dropdown-subItems-group">
+                                    <a href="./pages/categoryPage.html">Casual Wear</a>
+                                    <a href="./pages/categoryPage.html">Work & Office</a>
+                                    <a href="./pages/categoryPage.html">Party & Evening</a>
+                                    <a href="./pages/categoryPage.html">Sportswear</a>
+                                </div>
+                            </div>
+                            <div class="dropdown-col">
+                                <div class="dropdown-col-title">Home & living</div>
+                                <div class="dropdown-subItems-group">
+                                    <a href="./pages/categoryPage.html">Modern & Contemporary</a>
+                                    <a href="./pages/categoryPage.html">Farmhouse & Rustic</a>
+                                    <a href="./pages/categoryPage.html">Bohemian & Eclectic</a>
+                                    <a href="./pages/categoryPage.html">Minimalist & Scandinavian</a>
+                                </div>
+                            </div>
+                            <div class="dropdown-col">
+                                <div class="dropdown-col-title">Beauty & health</div>
+                                <div class="dropdown-subItems-group">
+                                    <a href="./pages/categoryPage.html">Skincare</a>
+                                    <a href="./pages/categoryPage.html">Makeup</a>
+                                    <a href="./pages/categoryPage.html">Haircut</a>
+                                    <a href="./pages/categoryPage.html">Fragrances</a>
+                                </div>
+                            </div>
+                            <div class="dropdown-col">
+                                <div class="dropdown-col-title">Fitness & sports</div>
+                                <div class="dropdown-subItems-group">
+                                    <a href="./pages/categoryPage.html">Workout Apparel</a>
+                                    <a href="./pages/categoryPage.html">Footwear & Sneakers</a>
+                                    <a href="./pages/categoryPage.html">Seasonal Wear</a>
+                                    <a href="./pages/categoryPage.html">Compression Gear</a>
+                                </div>
+                            </div>
+                            <div class="dropdown-col">
+                                <div class="dropdown-col-title">Tools</div>
+                                <div class="dropdown-subItems-group">
+                                    <a href="./pages/categoryPage.html">Measuring Tools</a>
+                                    <a href="./pages/categoryPage.html">Hand Tools</a>
+                                    <a href="./pages/categoryPage.html">Power Tools</a>
+                                    <a href="./pages/categoryPage.html">Safety Tools</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="navbar-item underline-hover-parent opacity-a1s">
+                    <div class="dropdown">
+                        <div class="dropdown-overlay"></div>
+                        <button class="dropdown-btn navbar-btn">
+                            <span class="underline-hover">Shop</span>
+                            <span class="arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                    </path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-min-width">
+                            <div class="dropdown-subItems-group dropdown-subItems-group-min-width">
+                                <a href="./pages/categoryPage.html">
+                                    <span>Categories Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/product.html">
+                                    <span>Product Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/cartPage.html">
+                                    <span>Shopping Cart</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a><a href="./pages/wishlistPage.html">
+                                    <span>Wishlist</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/deliveryInfo.html">
+                                    <span>Delivery Info</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/payment.html">
+                                    <span>Payment</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="navbar-item underline-hover-parent opacity-a1s">
+                    <div class="dropdown">
+                        <div class="dropdown-overlay"></div>
+                        <button class="dropdown-btn navbar-btn">
+                            <span class="underline-hover">Pages</span>
+                            <span class="arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                    </path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-min-width">
+                            <div class="dropdown-subItems-group dropdown-subItems-group-min-width">
+                                <a href="./pages/auth.html">
+                                    <span>Auth Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/404.html">
+                                    <span>404 Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="navbar-item underline-hover-parent opacity-a1s">
+                    <div class="dropdown">
+                        <div class="dropdown-overlay"></div>
+                        <button class="dropdown-btn navbar-btn">
+                            <span class="underline-hover">Supports</span>
+                            <span class="arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                                    </path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-min-width">
+                            <div class="dropdown-subItems-group dropdown-subItems-group-min-width">
+                                <a href="./pages/about.html">
+                                    <span>About Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/contact.html">
+                                    <span>Contact Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/blog.html">
+                                    <span>Blog Page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/help.html">
+                                    <span>Help center page</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <a href="./pages/termsAndConditions.html">
+                                    <span>T & C</span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M14 12L10 16V8L14 12Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- header actions -->
+            <div class="header-actions">
+                <!-- search bar start -->
+                <div class="search-bar-container">
+                    <button class="search-btn">
+                        <svg width="31" height="31" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14.7917 22.5833C19.0949 22.5833 22.5833 19.0949 22.5833 14.7917C22.5833 10.4884 19.0949 7 14.7917 7C10.4884 7 7 10.4884 7 14.7917C7 19.0949 10.4884 22.5833 14.7917 22.5833Z"
+                                stroke="black" />
+                            <path d="M20.4584 20.457L26.125 26.1237" stroke="black" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="search-sidebar">
+                        <form action="#" class="search-form">
+                            <input type="text" placeholder="search...">
+                            <button>
+                                <svg width="30.5" height="30.5" viewBox="0 0 34 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M14.7917 22.5833C19.0949 22.5833 22.5833 19.0949 22.5833 14.7917C22.5833 10.4884 19.0949 7 14.7917 7C10.4884 7 7 10.4884 7 14.7917C7 19.0949 10.4884 22.5833 14.7917 22.5833Z"
+                                        stroke="black" />
+                                    <path d="M20.4584 20.457L26.125 26.1237" stroke="black" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                    <div class="searchbar-overlay">
+                        <button class="searchbar-close-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="45">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-miterlimit="10" stroke-width="1.2"
+                                    d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <!-- search bar end -->
+
+                <!-- wishlist start -->
+                <div class="wishlist-sidebar-container sidebar-containers">
+                    <button class="wishlist-btn sidebar-btn">
+                        <svg width="33" height="33" viewBox="0 0 34 34" fill="none" stroke="black"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                fill="black" />
+                        </svg>
+                        <span class="wishlist-btn-item-count cart-wishlist-btn-item-count">10</span>
+                    </button>
+                    <div class="wishlist-sidebar sidebar">
+                        <div class="sidebar-header">
+                            <div class="sidebar-header-title">Wishlist</div>
+                            <div class="sidebar-header-col">
+                                <button class="sidebar-close-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="wishlist-item-grid">
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/Aurora-Smart-Watch.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">Aurora Smart Watch</a>
+                                    <div class="wishlist-item-price">$74.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/Nova-Wireless-Earbuds.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">Nova Wireless Earbuds</a>
+                                    <div class="wishlist-item-price">$190.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/Zeb-opera-pic1-removebg-preview.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">Zeb Opera Speaker</a>
+                                    <div class="wishlist-item-price">$120.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/ZenFit-Running-Shoes.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">ZenFit Running Shoes</a>
+                                    <div class="wishlist-item-price">$250.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/HP-OmniBook-5.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">HP OmniBook 5</a>
+                                    <div class="wishlist-item-price">$500.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/FreshNest-Air-Purifier.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">FreshNest Air
+                                        Purifier</a>
+                                    <div class="wishlist-item-price">$79.99</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/PureFlow-Water-Bottle.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">PureFlow Water Bottle</a>
+                                    <div class="wishlist-item-price">$112.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/SkyView-Sunglasses.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">SkyView Sunglasses</a>
+                                    <div class="wishlist-item-price">$99.99</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/PowerMax-Fast-Charger.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">PowerMax Fast Charger</a>
+                                    <div class="wishlist-item-price">$35.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="wishlist-item">
+                                <a href="./pages/product.html" class="wishlist-item-img">
+                                    <img src="{% static 'catalog/images/ComfortCloud-Memory-Pillow.png'%}" alt="">
+                                </a>
+                                <div class="wishlist-item-content">
+                                    <a href="./pages/product.html" class="wishlist-item-name">ComfortCloud Memory
+                                        Pillow</a>
+                                    <div class="wishlist-item-price">$77.00</div>
+                                </div>
+                                <button class="wishlist-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="wishlist-bottom-header">
+                            <div class="wishlist-item-view-checkout-buttons opacity-a1s">
+                                <a href="./pages/wishlistPage.html" class="cart-item-view-cart">View wishlist</a>
+                                <a href="./pages/cartPage.html" class="cart-item-checkout">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar-overlay"></div>
+                </div>
+                <!-- wishlist end -->
+
+                <!-- cart sidebar start -->
+                <div class="cart-sidebar-container sidebar-containers">
+                    <button class="cart-btn sidebar-btn">
+                        <svg width="31.5" height="31.5" viewBox="0 0 34 34" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                stroke="black" />
+                            <path
+                                d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                stroke="black" />
+                            <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="cart-btn-item-count cart-wishlist-btn-item-count">3</span>
+                    </button>
+                    <div class="cart-sidebar sidebar">
+                        <div class="sidebar-header">
+                            <div class="sidebar-header-title">Shopping Cart</div>
+                            <div class="sidebar-header-col">
+                                <button class="sidebar-close-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="cart-item-grid">
+                            <div class="cart-item">
+                                <a href="./pages/product.html" class="cart-item-img">
+                                    <img src="{% static 'catalog/images/Aurora-Smart-Watch.png'%}" alt="">
+                                </a>
+                                <div class="cart-item-content">
+                                    <a href="./pages/product.html" class="cart-item-name">Aurora Smart Watch</a>
+                                    <div class="cart-item-price">$74.00</div>
+                                    <div class="cart-item-count">
+                                        <div class="cart-counter">
+                                            <button class="minus-btn">−</button>
+                                            <input type="number" value="1" min="1" max="20" class="count-input">
+                                            <button class="plus-btn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="cart-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="cart-item">
+                                <a href="./pages/product.html" class="cart-item-img">
+                                    <img src="{% static 'catalog/images/Nova-Wireless-Earbuds.png'%}" alt="">
+                                </a>
+                                <div class="cart-item-content">
+                                    <a href="./pages/product.html" class="cart-item-name">Nova Wireless Earbuds</a>
+                                    <div class="cart-item-price">$190.00</div>
+                                    <div class="cart-item-count">
+                                        <div class="cart-counter">
+                                            <button class="minus-btn">−</button>
+                                            <input type="number" value="1" min="1" max="20" class="count-input">
+                                            <button class="plus-btn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="cart-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="cart-item">
+                                <a href="./pages/product.html" class="cart-item-img">
+                                    <img src="{% static 'catalog/images/Zeb-opera-pic1-removebg-preview.png'%}" alt="">
+                                </a>
+                                <div class="cart-item-content">
+                                    <a href="./pages/product.html" class="cart-item-name">Zeb Opera Speaker</a>
+                                    <div class="cart-item-price">$120.00</div>
+                                    <div class="cart-item-count">
+                                        <div class="cart-counter">
+                                            <button class="minus-btn">−</button>
+                                            <input type="number" value="1" min="1" max="20" class="count-input">
+                                            <button class="plus-btn">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="cart-item-delete">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="cart-bottom-header">
+                            <div class="cart-item-total-price">
+                                <span>Subtotal:</span>
+                                <span>$74.00</span>
+                            </div>
+                            <div class="cart-item-view-checkout-buttons opacity-a1s">
+                                <a href="./pages/cartPage.html" class="cart-item-view-cart">View cart</a>
+                                <a href="./pages/deliveryInfo.html" class="cart-item-checkout">Checkout</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar-overlay"></div>
+                </div>
+                <!-- cart sidebar end -->
+
+                <!-- user sidebar start -->
+
+                <!-- if user is logged in -->
+                <div class="user-sidebar-contianer sidebar-containers">
+                    <button class="user-btn sidebar-btn">
+                        <svg width="31" height="33" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M26 26C25.43 15.5004 8.57 15.5004 8 26M20.6 11.375C20.6 12.2701 20.2207 13.1286 19.5456 13.7615C18.8705 14.3944 17.9548 14.75 17 14.75C16.0452 14.75 15.1295 14.3944 14.4544 13.7615C13.7793 13.1286 13.4 12.2701 13.4 11.375C13.4 10.4799 13.7793 9.62145 14.4544 8.98851C15.1295 8.35558 16.0452 8 17 8C17.9548 8 18.8705 8.35558 19.5456 8.98851C20.2207 9.62145 20.6 10.4799 20.6 11.375Z"
+                                stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="user-sidebar sidebar">
+                        <div class="sidebar-header">
+                            <div class="sidebar-header-title">Account</div>
+                            <div class="sidebar-header-col">
+                                <button class="sidebar-close-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25">
+                                        <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                                            d="m7.757 16.243l8.486-8.486m0 8.486L7.757 7.757" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="user-sidebar-grid">
+                            <div class="user-sidebar-profile">
+                                <div class="user-sidebar-img">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                        <path fill="currentColor"
+                                            d="M224 256a128 128 0 1 0 0-256a128 128 0 1 0 0 256m-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512h388.6c16.4 0 29.7-13.3 29.7-29.7c0-98.5-79.8-178.3-178.3-178.3z"
+                                            stroke-width="13" stroke="currentColor" />
+                                    </svg>
+                                </div>
+                                <div class="user-sidebar-name-title">
+                                    <div class="user-sidebar-name">Norman Bates</div>
+                                    <div class="user-sidebar-address">
+                                        <span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"
+                                                viewBox="0 0 256 256">
+                                                <path fill="currentColor"
+                                                    d="M123.76 108.24a6 6 0 0 0 8.48 0l40-40a6 6 0 0 0 0-8.48l-40-40a6 6 0 0 0-8.48 0l-40 40a6 6 0 0 0 0 8.48ZM128 32.49L159.51 64L128 95.51L96.49 64Zm4.24 115.27a6 6 0 0 0-8.48 0l-40 40a6 6 0 0 0 0 8.48l40 40a6 6 0 0 0 8.48 0l40-40a6 6 0 0 0 0-8.48ZM128 223.51L96.49 192L128 160.49L159.51 192Zm108.24-99.75l-40-40a6 6 0 0 0-8.48 0l-40 40a6 6 0 0 0 0 8.48l40 40a6 6 0 0 0 8.48 0l40-40a6 6 0 0 0 0-8.48M192 159.51L160.49 128L192 96.49L223.51 128Zm-83.76-35.75l-40-40a6 6 0 0 0-8.48 0l-40 40a6 6 0 0 0 0 8.48l40 40a6 6 0 0 0 8.48 0l40-40a6 6 0 0 0 0-8.48M64 159.51L32.49 128L64 96.49L95.51 128Z" />
+                                            </svg>
+                                        </span>
+                                        <span>norman1036775</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="user-sidebar-item-grid opacity-a1s">
+                                <div class="user-sidebar-item-con">
+                                    <div class="user-sidebar-items">
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M15.6 13.8C17.4655 13.8 18.9778 12.2778 18.9778 10.4C18.9778 8.52223 17.4655 7 15.6 7C13.7345 7 12.2222 8.52223 12.2222 10.4C12.2222 12.2778 13.7345 13.8 15.6 13.8Z"
+                                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                                    <path
+                                                        d="M23.2 24C23.2 21.9711 22.3993 20.0253 20.974 18.5906C19.5487 17.156 17.6156 16.35 15.6 16.35C13.5844 16.35 11.6513 17.156 10.226 18.5906C8.80071 20.0253 8 21.9711 8 24H23.2Z"
+                                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </span>
+                                            <span>Personal Info</span>
+                                        </a>
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M16 25C16 25 9 19.6 9 14.2C9 9.7 12.5 7 16 7C19.5 7 23 9.7 23 14.2C23 19.6 16 25 16 25ZM16 16.9C16.6962 16.9 17.3639 16.6155 17.8562 16.1092C18.3484 15.6028 18.625 14.9161 18.625 14.2C18.625 13.4839 18.3484 12.7972 17.8562 12.2908C17.3639 11.7845 16.6962 11.5 16 11.5C15.3038 11.5 14.6361 11.7845 14.1438 12.2908C13.6516 12.7972 13.375 13.4839 13.375 14.2C13.375 14.9161 13.6516 15.6028 14.1438 16.1092C14.6361 16.6155 15.3038 16.9 16 16.9Z"
+                                                        stroke="black" />
+                                                </svg>
+                                            </span>
+                                            <span>Addresses</span>
+                                        </a>
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.5378 23.103C17.3815 23.3758 17.1572 23.6023 16.8873 23.7597C16.6174 23.9171 16.3114 24 16 24C15.6886 24 15.3826 23.9171 15.1127 23.7597C14.8428 23.6023 14.6185 23.3758 14.4622 23.103M21.3333 11.761C21.3333 10.2334 20.7716 8.76799 19.7716 7.6878C18.7716 6.60761 17.4133 6 16 6C14.5867 6 13.2293 6.60671 12.2284 7.6878C11.2284 8.76799 10.6667 10.2334 10.6667 11.761C10.6667 18.4825 8 20.4026 8 20.4026H24C24 20.4026 21.3333 18.4825 21.3333 11.761Z"
+                                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </span>
+                                            <span>Notifications</span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="user-sidebar-item-con">
+                                    <div class="user-sidebar-item-title">
+                                        Order listing
+                                    </div>
+                                    <div class="user-sidebar-items">
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M9 11V22.2105C9 22.4199 9.08318 22.6207 9.23123 22.7688C9.37929 22.9168 9.58009 23 9.78947 23H22.4211C22.6304 23 22.8312 22.9168 22.9793 22.7688C23.1273 22.6207 23.2105 22.4199 23.2105 22.2105V11H9Z"
+                                                        stroke="black" stroke-linejoin="round" />
+                                                    <path
+                                                        d="M23.2105 11L20.9736 8H11.237L9 11M19.0875 13.6053C19.0875 15.2624 17.7525 16.6053 16.1053 16.6053C14.458 16.6053 13.1226 15.2624 13.1226 13.6053"
+                                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </span>
+                                            <span>Orders</span>
+                                        </a>
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M8.24 15.25C7.84461 14.8572 7.53134 14.3897 7.31845 13.8747C7.10556 13.3596 6.99731 12.8073 7 12.25C7 11.1228 7.44777 10.0418 8.2448 9.24481C9.04183 8.44778 10.1228 8.00002 11.25 8.00002C12.83 8.00002 14.21 8.86002 14.94 10.14H16.06C16.4311 9.48908 16.9681 8.94811 17.6163 8.57219C18.2645 8.19628 19.0007 7.99886 19.75 8.00002C20.8772 8.00002 21.9582 8.44778 22.7552 9.24481C23.5522 10.0418 24 11.1228 24 12.25C24 13.42 23.5 14.5 22.76 15.25L15.5 22.5L8.24 15.25ZM23.46 15.96C24.41 15 25 13.7 25 12.25C25 10.8576 24.4469 9.52227 23.4623 8.53771C22.4777 7.55314 21.1424 7.00002 19.75 7.00002C18 7.00002 16.45 7.85002 15.5 9.17002C15.0151 8.49652 14.3766 7.94834 13.6375 7.57095C12.8984 7.19356 12.0799 6.99784 11.25 7.00002C9.85761 7.00002 8.52226 7.55314 7.53769 8.53771C6.55312 9.52227 6 10.8576 6 12.25C6 13.7 6.59 15 7.54 15.96L15.5 23.92L23.46 15.96Z"
+                                                        fill="black" />
+                                                </svg>
+                                            </span>
+                                            <span>Wishlist</span>
+                                        </a>
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M19.2188 18.75C19.0779 18.75 18.9427 18.8071 18.8431 18.9087C18.7435 19.0102 18.6875 19.148 18.6875 19.2917C18.6875 19.4353 18.7435 19.5731 18.8431 19.6747C18.9427 19.7763 19.0779 19.8333 19.2188 19.8333H21.3438C21.4846 19.8333 21.6198 19.7763 21.7194 19.6747C21.819 19.5731 21.875 19.4353 21.875 19.2917C21.875 19.148 21.819 19.0102 21.7194 18.9087C21.6198 18.8071 21.4846 18.75 21.3438 18.75H19.2188ZM7 11.9792C7 11.189 7.30784 10.4313 7.8558 9.87258C8.40376 9.31388 9.14695 9 9.92188 9H21.0781C21.8531 9 22.5962 9.31388 23.1442 9.87258C23.6922 10.4313 24 11.189 24 11.9792V19.0208C24 19.811 23.6922 20.5687 23.1442 21.1274C22.5962 21.6861 21.8531 22 21.0781 22H9.92188C9.14695 22 8.40376 21.6861 7.8558 21.1274C7.30784 20.5687 7 19.811 7 19.0208V11.9792ZM9.92188 10.0833C9.42874 10.0833 8.9558 10.2831 8.6071 10.6386C8.2584 10.9941 8.0625 11.4764 8.0625 11.9792V13.3333H22.9375V11.9792C22.9375 11.4764 22.7416 10.9941 22.3929 10.6386C22.0442 10.2831 21.5713 10.0833 21.0781 10.0833H9.92188ZM22.9375 14.4167H8.0625V19.0208C8.0625 20.0673 8.8955 20.9167 9.92188 20.9167H21.0781C21.5713 20.9167 22.0442 20.7169 22.3929 20.3614C22.7416 20.0059 22.9375 19.5236 22.9375 19.0208V14.4167Z"
+                                                        fill="black" />
+                                                </svg>
+                                            </span>
+                                            <span>Payment methods</span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="user-sidebar-item-con">
+                                    <div class="user-sidebar-item-title">
+                                        Customer service
+                                    </div>
+                                    <div class="user-sidebar-items">
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M15.5 24C20.1944 24 24 20.1944 24 15.5C24 10.8056 20.1944 7 15.5 7C10.8056 7 7 10.8056 7 15.5C7 20.1944 10.8056 24 15.5 24Z"
+                                                        stroke="black" />
+                                                    <path
+                                                        d="M15.5 21.6389C15.7608 21.6389 15.9722 21.4275 15.9722 21.1667C15.9722 20.9059 15.7608 20.6944 15.5 20.6944C15.2392 20.6944 15.0278 20.9059 15.0278 21.1667C15.0278 21.4275 15.2392 21.6389 15.5 21.6389Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M15.5 19.2778V18.4684C15.5 17.7941 15.8372 17.1641 16.3982 16.7901L16.9639 16.4123C17.385 16.1312 17.7303 15.7506 17.9692 15.3041C18.208 14.8577 18.3331 14.3592 18.3333 13.8529V13.6111C18.3333 12.8597 18.0348 12.139 17.5035 11.6076C16.9721 11.0763 16.2514 10.7778 15.5 10.7778C14.7485 10.7778 14.0279 11.0763 13.4965 11.6076C12.9652 12.139 12.6667 12.8597 12.6667 13.6111"
+                                                        stroke="black" />
+                                                </svg>
+                                            </span>
+                                            <span>Help</span>
+                                        </a>
+                                        <a href="#" class="user-sidebar-item">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M15 11.4H14.9928M15 18.6V14.1M6 15C6 19.9707 10.0293 24 15 24C19.9707 24 24 19.9707 24 15C24 10.0293 19.9707 6 15 6C10.0293 6 6 10.0293 6 15Z"
+                                                        stroke="black" stroke-miterlimit="10" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </span>
+                                            <span>Terms & conditions</span>
+                                        </a>
+                                        <a href="#" class="user-sidebar-item user-sidebar-item-logout">
+                                            <span>
+                                                <svg width="31" height="31" viewBox="0 0 31 31" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.3963 24H10.8667C9.83533 24 9 22.9129 9 21.5718V9.42722C9 8.08706 9.83533 7 10.8667 7H17.4M19.7333 18.8056L23 15.5L19.7333 12.1944M13.6667 15.4962H23"
+                                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                            </span>
+                                            <span>Logout</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar-overlay"></div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+    <!-- header end -->
+{% endblock content %}
