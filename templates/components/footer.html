@@ -10,10 +10,12 @@
                     <div class="footer-main-col">
                         <div class="footer-main-col-title">Category</div>
                         <div class="footer-main-col-links">
-                            <a href="#" class="footer-main-col-link">For Women</a>
-                            <a href="#" class="footer-main-col-link">For Men</a>
+                            {% for category in categorys %}
+                            <a href="#" class="footer-main-col-link">{{category.name}}</a>
+                            {% comment %} <a href="#" class="footer-main-col-link">For Men</a>
                             <a href="#" class="footer-main-col-link">Home & Living</a>
-                            <a href="#" class="footer-main-col-link">Accessories</a>
+                            <a href="#" class="footer-main-col-link">Accessories</a> {% endcomment %}
+                            {% endfor %}
                         </div>
                     </div>
                     <div class="footer-main-col">

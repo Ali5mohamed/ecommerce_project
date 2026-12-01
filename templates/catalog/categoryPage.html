@@ -56,7 +56,7 @@ footer start - footer end
 <body>
 
     <!-- header start -->
-    {% comment %} <header class="header layout">
+     {% comment %} <header class="header layout">
         <div class="header-flex layout-flex">
 
             <!-- header logo and menu -->
@@ -1038,7 +1038,7 @@ footer start - footer end
             </div>
 
         </div>
-    </header> {% endcomment %}
+    </header>  {% endcomment %}
     <!-- header end -->
 
 
@@ -1529,10 +1529,12 @@ footer start - footer end
                     <!-- category page filter flex category -->
                     <div class="cg-filter-flex-categories">
                         <div class="cg-filter-flex-title cg-filter-flex-title-categories">Categories</div>
+                        {% for category in categorys %}
                         <div class="cg-filter-flex-category-grid">
                             <div class="cg-filter-flex-dropdown">
+                                
                                 <button class="cg-filter-flex-btn">
-                                    <span>Electronics</span>
+                                    <span>{{category.name}}</span>
                                     <span class="cg-filter-flex-btn-arrow">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
                                             <path
@@ -1541,14 +1543,19 @@ footer start - footer end
                                         </svg>
                                     </span>
                                 </button>
+                                
                                 <div class="cg-filter-flex-menu">
-                                    <a href="#" class="cg-filter-flex-menu-item">Smartphone</a>
-                                    <a href="#" class="cg-filter-flex-menu-item">Laptop</a>
+                                    {% for subcategorie in category.subcategories.all %}
+                                    {% comment %} <a href="#" class="cg-filter-flex-menu-item">Smartphone</a> {% endcomment %}
+                                    <a href="{%url 'categorypage' subcategorie.id%}">{{subcategorie.name}}</a>
+                                    {% comment %} <a href="#" class="cg-filter-flex-menu-item">Laptop</a>
                                     <a href="#" class="cg-filter-flex-menu-item">Smart device</a>
-                                    <a href="#" class="cg-filter-flex-menu-item">Audio</a>
+                                    <a href="#" class="cg-filter-flex-menu-item">Audio</a> {% endcomment %}
+                                    {% endfor %}
                                 </div>
+                                
                             </div>
-                            <div class="cg-filter-flex-dropdown">
+                            {% comment %} <div class="cg-filter-flex-dropdown">
                                 <button class="cg-filter-flex-btn">
                                     <span>Fashion</span>
                                     <span class="cg-filter-flex-btn-arrow">
@@ -1637,8 +1644,9 @@ footer start - footer end
                                     <a href="#" class="cg-filter-flex-menu-item">Smart device</a>
                                     <a href="#" class="cg-filter-flex-menu-item">Audio</a>
                                 </div>
-                            </div>
+                            </div> {% endcomment %}
                         </div>
+                        {% endfor %}
                     </div>
                     <!-- category page fitler flex price -->
                     <div class="cg-filter-flex-price-filter">
@@ -1796,13 +1804,14 @@ footer start - footer end
                 <!-- category page result flex -->
                 <div class="cg-result-flex">
                     <div class="cg-result-product-grid">
+                        {% for product in products %}
                         <a href="../pages/product.html" class="product-card">
                             <div class="product-image">
-                                <img src="{% static 'catalog/images/Aurora-Smart-Watch.png'%}" alt="" />
+                                <img src=" {{ product.image.url}}" alt="{{product.name}}" />
                             </div>
                             <div class="product-info">
-                                <p class="product-name">Aurora Smart Watch</p>
-                                <p class="product-price">$29.99</p>
+                                <p class="product-name">{{product.name}}</p>
+                                <p class="product-price">${{product.price}}</p>
                             </div>
                             <div class="product-cart-wishlist-add-btn">
                                 <button class="product-cart-add-btn">
@@ -1831,7 +1840,8 @@ footer start - footer end
                                 </button>
                             </div>
                         </a>
-                        <a href="../pages/product.html" class="product-card">
+                        {% endfor %}
+                        {% comment %} <a href="../pages/product.html" class="product-card">
                             <div class="product-image">
                                 <img src="../assets/images/Nova-Wireless-Earbuds.png" alt="" />
                             </div>
@@ -2215,8 +2225,11 @@ footer start - footer end
                                     </svg>
                                 </button>
                             </div>
-                        </a>
+                        </a> {% endcomment %}
+                        
                     </div>
+                   
+                  
                     <button class="cg-result-product-show-more">
                         <span>Show more</span>
                         <span>
@@ -2239,7 +2252,7 @@ footer start - footer end
 
 
     <!-- footer start -->
-    <footer class="footer layout">
+    {% comment %} <footer class="footer layout">
         <!-- footer main(row1) -->
         <div class="footer-main">
             <div class="footer-main-flex layout-flex">
@@ -2393,12 +2406,12 @@ footer start - footer end
                 </div>
             </div>
         </div>
-    </footer>
+    </footer> {% endcomment %}
     <!-- footer end -->
 
 
-    <script src="../assets/js/global.js"></script>
-    <script src="../assets/js/categoryPage.js"></script>
+    <script src="{% static 'catalog/js/global.js'%}"></script>
+    <script src="{% static 'catalog/js/categoryPage.js'%}"></script>
 </body>
 
 </html>

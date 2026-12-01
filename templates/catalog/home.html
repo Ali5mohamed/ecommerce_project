@@ -120,17 +120,19 @@ Home
         <div class="suggestion-section layout">
             <div class="suggestion-section-flex layout-flex">
                 <div class="suggestion-section-grid">
+                    {% for category in categorys %}
                     <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col1">
                         <div class="suggestion-content">
                             <div class="suggestion-title">
-                                Woman's
+                                {{category.name}}
                             </div>
                         </div>
                         <div class="suggestion-image">
                             <img src="{% static 'catalog/images/woman-1.png'%}" alt="" class="suggestion-img suggestion-img1">
                         </div>
                     </a>
-                    <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col2">
+                    {% endfor %}
+                    {% comment %} <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col2">
                         <div class="suggestion-content">
                             <div class="suggestion-title">
                                 Man's
@@ -159,7 +161,7 @@ Home
                         <div class="suggestion-image">
                             <img src="{% static 'catalog/images/elec-1.png'%}" alt="" class="suggestion-img suggestion-img4">
                         </div>
-                    </a>
+                    </a> {% endcomment %}
                 </div>
             </div>
         </div>

@@ -54,8 +54,10 @@
                                 </button>
                                 <div class="menu-dropdown-menu opacity-a1s">
                                     <div class="menu-dropdown-menu-flex">
+                                        {% for category in categorys %}
                                         <div class="menu-dropdown-menu-items">
-                                            <div class="menu-dropdown-menu-item-title">Electronics</div>
+                                            
+                                            <div class="menu-dropdown-menu-item-title">{{category.name}}</div>
                                             <div class="menu-dropdown-menu-item-links">
                                                 <a href="./pages/categoryPage.html">Smartphones</a>
                                                 <a href="./pages/categoryPage.html">Laptops</a>
@@ -63,7 +65,8 @@
                                                 <a href="./pages/categoryPage.html">Audio</a>
                                             </div>
                                         </div>
-                                        <div class="menu-dropdown-menu-items">
+                                        {%endfor%}
+                                        {% comment %} <div class="menu-dropdown-menu-items">
                                             <div class="menu-dropdown-menu-item-title">Fashion</div>
                                             <div class="menu-dropdown-menu-item-links">
                                                 <a href="./pages/categoryPage.html">Casual Wear</a>
@@ -107,7 +110,7 @@
                                                 <a href="./pages/categoryPage.html">Power Tools</a>
                                                 <a href="./pages/categoryPage.html">Safety Tools</a>
                                             </div>
-                                        </div>
+                                        </div> {% endcomment %}
                                     </div>
                                 </div>
                             </div>
@@ -207,10 +210,11 @@
             <!-- header navbar -->
             <nav class="navbar">
                 <div class="navbar-item opacity-a1s">
-                    <a href="./index.html" class="navbar-btn navbar-link-btn">
+                    <a href="{% url 'home'%}" class="navbar-btn navbar-link-btn">
                         <span>Home</span>
                     </a>
                 </div>
+                
                 <div class="navbar-item underline-hover-parent opacity-a1s">
                     <div class="dropdown">
                         <div class="dropdown-overlay"></div>
@@ -224,17 +228,23 @@
                                 </svg>
                             </span>
                         </button>
+                        
                         <div class="dropdown-menu Categories-dropdown-menu">
+                            {% for category in categorys %}
                             <div class="dropdown-col">
-                                <div class="dropdown-col-title">Electronics</div>
+                                
+                                <div class="dropdown-col-title">{{category.name}}</div>
+                                {% for subcategorie in category.subcategories.all %}
                                 <div class="dropdown-subItems-group">
-                                    <a href="./pages/categoryPage.html">Smartphone</a>
-                                    <a href="./pages/categoryPage.html">Laptops</a>
+                                    <a href="{%url 'categorypage' subcategorie.id%}">{{subcategorie.name}}</a>
+                                    {% comment %} <a href="./pages/categoryPage.html">Laptops</a>
                                     <a href="./pages/categoryPage.html">Smart Devices</a>
-                                    <a href="./pages/categoryPage.html">Audio</a>
-                                </div>
+                                    <a href="./pages/categoryPage.html">Audio</a> {% endcomment %}
+                                </div> 
+                                {% endfor %}
                             </div>
-                            <div class="dropdown-col">
+                            {% endfor %}
+                            {% comment %} <div class="dropdown-col">
                                 <div class="dropdown-col-title">Fashion</div>
                                 <div class="dropdown-subItems-group">
                                     <a href="./pages/categoryPage.html">Casual Wear</a>
@@ -278,10 +288,11 @@
                                     <a href="./pages/categoryPage.html">Power Tools</a>
                                     <a href="./pages/categoryPage.html">Safety Tools</a>
                                 </div>
-                            </div>
+                            </div> {% endcomment %}
                         </div>
                     </div>
-                </div>
+                </div> 
+                
                 <div class="navbar-item underline-hover-parent opacity-a1s">
                     <div class="dropdown">
                         <div class="dropdown-overlay"></div>
@@ -297,14 +308,14 @@
                         </button>
                         <div class="dropdown-menu dropdown-menu-min-width">
                             <div class="dropdown-subItems-group dropdown-subItems-group-min-width">
-                                <a href="./pages/categoryPage.html">
+                                <a href="{%url 'categorys'%}">
                                     <span>Categories Page</span>
                                     <span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
                                             <path d="M14 12L10 16V8L14 12Z"></path>
                                         </svg>
                                     </span>
-                                </a>
+                                </a> 
                                 <a href="./pages/product.html">
                                     <span>Product Page</span>
                                     <span>
@@ -458,9 +469,9 @@
                         </svg>
                     </button>
                     <div class="search-sidebar">
-                        <form action="#" class="search-form">
-                            <input type="text" placeholder="search...">
-                            <button>
+                        <form method = "GET" action="" class="search-form">
+                            <input type="text" name="search" placeholder="search...">
+                            <button type="submit">
                                 <svg width="30.5" height="30.5" viewBox="0 0 34 34" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
