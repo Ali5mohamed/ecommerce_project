@@ -1,0 +1,873 @@
+{% extends "catalog/base.html" %}
+{% load static %}
+{% comment %} <img src="{% static 'catalog/images/PureFlow-Water-Bottle.png' %}"> {% endcomment %}
+
+
+{% block title %}
+Home
+{% endblock %}
+
+
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'catalog/css/index.css' %}">
+{% endblock %}
+
+{% block content %}
+    
+      <!-- hero start -->
+    <section class="swiper-section hero-section layout">
+        <div class="swiper-section-flex hero-section-flex layout-flex">
+
+            <!-- hero swiper buttons -->
+            <div class="swiper-buttons hero-swiper-buttons">
+                <div class="hero-swiper-buttons-flex">
+                    <button class="custom-swiper-button prev">‹</button>
+                    <button class="custom-swiper-button next">›</button>
+                </div>
+            </div>
+            <div class="swiper-custom-pagination hero-swiper-custom-pagination"></div>
+
+            <!-- hero swiper -->
+            <div class="swiper hero-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide hero-swiper-slide">
+                        <div class="hero-swiper-slide-flex">
+                            <div class="hero-content">
+                                <div class="hero-swiper-deals">Deal of the day</div>
+                                <div class="hero-title">Headphones Promax</div>
+                                <div class="hero-subtitle">Awesome products for the dynamic urban lifestyle</div>
+                                <div class="hero-buttons">
+                                    <a href="./pages/product.html" class="hero-button primary-button">
+                                        <span>Shop Now</span>
+                                        <span>
+                                            <svg width="27" height="27" viewBox="0 0 34 34" fill="none"
+                                                stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M10.5187 21.806L19.3306 13.2964L11.9071 13.1668L11.8609 12.1688L21.0519 12.3293L20.8915 21.5203L19.8957 21.4392L20.0253 14.0157L11.2134 22.5253L10.5187 21.806Z"
+                                                    fill="none" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="hero-img">
+                                <img src="{% static 'catalog/images/category_image4.png'%}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide hero-swiper-slide">
+                        <div class="hero-swiper-slide-flex">
+                            <div class="hero-content">
+                                <div class="hero-swiper-deals">Limited Offer</div>
+                                <div class="hero-title">Nova Wireless Earbuds</div>
+                                <div class="hero-subtitle">Track your fitness and stay connected</div>
+                                <div class="hero-buttons">
+                                    <a href="./pages/product.html" class="hero-button primary-button">
+                                        <span>Shop Now</span>
+                                        <span>
+                                            <svg width="27" height="27" viewBox="0 0 34 34" fill="none"
+                                                stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M10.5187 21.806L19.3306 13.2964L11.9071 13.1668L11.8609 12.1688L21.0519 12.3293L20.8915 21.5203L19.8957 21.4392L20.0253 14.0157L11.2134 22.5253L10.5187 21.806Z"
+                                                    fill="none" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="hero-img">
+                                <img src="{% static 'catalog/images/Nova-Wireless-Earbuds.png'%}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide hero-swiper-slide">
+                        <div class="hero-swiper-slide-flex">
+                            <div class="hero-content">
+                                <div class="hero-swiper-deals">Exclusive Deal</div>
+                                <div class="hero-title">ZenFit Running Shoes</div>
+                                <div class="hero-subtitle">Experience premium sound quality</div>
+                                <div class="hero-buttons">
+                                    <a href="./pages/product.html" class="hero-button primary-button">
+                                        <span>Shop Now</span>
+                                        <span>
+                                            <svg width="27" height="27" viewBox="0 0 34 34" fill="none"
+                                                stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M10.5187 21.806L19.3306 13.2964L11.9071 13.1668L11.8609 12.1688L21.0519 12.3293L20.8915 21.5203L19.8957 21.4392L20.0253 14.0157L11.2134 22.5253L10.5187 21.806Z"
+                                                    fill="none" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="hero-img">
+                                <img src="{% static 'catalog/images/ZenFit-Running-Shoes.png'%}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination hero-swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+    <!-- hero end -->
+ 
+
+    <!-- suggestion section start -->
+    <section class="suggestion-section">
+        <!-- normal suggestion -->
+        <div class="suggestion-section layout">
+            <div class="suggestion-section-flex layout-flex">
+                <div class="suggestion-section-grid">
+                    {% for category in categorys %}
+                    <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col1">
+                        <div class="suggestion-content">
+                            <div class="suggestion-title">
+                                {{category.name}}
+                            </div>
+                        </div>
+                        <div class="suggestion-image">
+                            <img src="{% static 'catalog/images/woman-1.png'%}" alt="" class="suggestion-img suggestion-img1">
+                        </div>
+                    </a>
+                    {% endfor %}
+                    {% comment %} <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col2">
+                        <div class="suggestion-content">
+                            <div class="suggestion-title">
+                                Man's
+                            </div>
+                        </div>
+                        <div class="suggestion-image">
+                            <img src="{% static 'catalog/images/mans-1.png'%}" alt="" class="suggestion-img suggestion-img2">
+                        </div>
+                    </a>
+                    <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col3">
+                        <div class="suggestion-content">
+                            <div class="suggestion-title">
+                                Accessories
+                            </div>
+                        </div>
+                        <div class="suggestion-image">
+                            <img src="{% static 'catalog/images/Accessories-2.png'%}" alt="" class="suggestion-img suggestion-img3">
+                        </div>
+                    </a>
+                    <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col4">
+                        <div class="suggestion-content">
+                            <div class="suggestion-title">
+                                Electronics
+                            </div>
+                        </div>
+                        <div class="suggestion-image">
+                            <img src="{% static 'catalog/images/elec-1.png'%}" alt="" class="suggestion-img suggestion-img4">
+                        </div>
+                    </a> {% endcomment %}
+                </div>
+            </div>
+        </div>
+
+        <!-- swiper suggestion -->
+        <div class="swiper-section suggestion-swiper-section layout">
+            <div class="swiper-section-flex suggestion-swiper-section-flex">
+                <!-- suggestion swiper buttons -->
+                <div class="swiper-buttons suggestion-swiper-buttons">
+                    <button class="custom-swiper-button suggestion-custom-swiper-button prev">‹</button>
+                    <button class="custom-swiper-button suggestion-custom-swiper-button next">›</button>
+                </div>
+                <div class="swiper-custom-pagination suggestion-swiper-custom-pagination"></div>
+
+                <!-- suggestion swiper -->
+                <div class="swiper suggestionSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide suggestion-swiper-slide">
+                            <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col1">
+                                <div class="suggestion-content">
+                                    <div class="suggestion-title">
+                                        Woman's
+                                    </div>
+                                </div>
+                                <div class="suggestion-image">
+                                    <img src="{% static 'catalog/images/woman-1.png'%}" alt=""
+                                        class="suggestion-img suggestion-img1">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide suggestion-swiper-slide">
+                            <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col2">
+                                <div class="suggestion-content">
+                                    <div class="suggestion-title">
+                                        Man's
+                                    </div>
+                                </div>
+                                <div class="suggestion-image">
+                                    <img src="{% static 'catalog/images/mans-1.png'%}" alt=""
+                                        class="suggestion-img suggestion-img2">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide suggestion-swiper-slide">
+                            <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col3">
+                                <div class="suggestion-content">
+                                    <div class="suggestion-title">
+                                        Accessories
+                                    </div>
+                                </div>
+                                <div class="suggestion-image">
+                                    <img src="{% static 'catalog/images/Accessories-2.png'%}" alt=""
+                                        class="suggestion-img suggestion-img3">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide suggestion-swiper-slide">
+                            <a href="./pages/categoryPage.html" class="suggestion-col suggestion-col4">
+                                <div class="suggestion-content">
+                                    <div class="suggestion-title">
+                                        Electronics
+                                    </div>
+                                </div>
+                                <div class="suggestion-image">
+                                    <img src="{% static 'catalog/images/elec-1.png'%}" alt=""
+                                        class="suggestion-img suggestion-img4">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- suggestion section end -->
+
+
+
+    <!-- product section start -->
+    <section class="product-section layout">
+        <div class="product-section-flex layout-flex">
+            <div class="product-title">Product</div>
+
+            <div class="product-grid">
+                {% for product in products %}
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        {% comment %} <img src="{% static 'catalog/images/Aurora-Smart-Watch.png'%}" alt="" /> {% endcomment %}
+                        <img src="{{product.image.url}}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">{{product.name}}</p>
+                        <p class="product-price">${{product.price}}</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                {% endfor %}
+                {% comment %} <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/Nova-Wireless-Earbuds.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">Nova Wireless Earbuds</p>
+                        <p class="product-price">$39.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/Zeb-opera-pic1-removebg-preview.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">EchoSound Headphones</p>
+                        <p class="product-price">$49.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/ZenFit-Running-Shoes.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">ZenFit Running Shoes</p>
+                        <p class="product-price">$59.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/HP-OmniBook-5.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">HP OmniBook 5</p>
+                        <p class="product-price">$69.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/PureFlow-Water-Bottle.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">PureFlow Water Bottle</p>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/FreshNest-Air-Purifier.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">FreshNest Air Purifier</p>
+                        <p class="product-price">$79.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/SkyView-Sunglasses.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">SkyView Sunglasses</p>
+                        <p class="product-price">$99.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/FlexPro-Laptop-Backpack.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">FlexPro Laptop Backpack</p>
+                        <p class="product-price">$69.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/HomeBrew-Coffee-Maker.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">HomeBrew Coffee Maker</p>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/PowerMax-Fast-Charger.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">PowerMax Fast Charger</p>
+                        <p class="product-price">$79.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a>
+                <a href="./pages/product.html" class="product-card">
+                    <div class="product-image">
+                        <img src="{% static 'catalog/images/ComfortCloud-Memory-Pillow.png'%}" alt="" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">ComfortCloud Memory Pillow</p>
+                        <p class="product-price">$99.99</p>
+                    </div>
+                    <div class="product-cart-wishlist-add-btn">
+                        <button class="product-cart-add-btn">
+                            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                    stroke="black" />
+                                <path
+                                    d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                    stroke="black" />
+                                <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="product-wishlist-add-btn">
+                            <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                    fill="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </a> {% endcomment %}
+            </div>
+        </div>
+    </section>
+    <!-- product section end -->
+
+    <!-- deals section start -->
+    <section class="deals-section layout">
+        <div class="deals-section-flex layout-flex">
+            <div class="deals-title">Special offers for you</div>
+            <div class="deals-container">
+                <div class="deals-time">This week</div>
+                <div class="deals-name">Weekly Best Deals</div>
+                <div class="deals-countdown">
+                    <div class="deals-day">12d</div>
+                    <span class="deals-space-for-time">:</span>
+                    <div class="deals-hour">4h</div>
+                    <span class="deals-space-for-time">:</span>
+                    <div class="deals-minute">10m</div>
+                </div>
+                <div class="deals-discount">30% off</div>
+                <div class="deals-button">
+                    <a href="#" class="primary-button">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- deals section end -->
+
+    <!-- trending section start -->
+    <section class="trending layout">
+        <div class="trending-flex layout-flex">
+            <div class="trending-title">
+                <div class="trending-title-main">
+                    You may also like
+                </div>
+                <div class="trending-title-sub">
+                    Clean silhouettes, quality materials, and timeless appeal
+                </div>
+            </div>
+            <div class="trending-item-container">
+                <div class="trending-item-div">
+                    <a href="./pages/product.html" class="trending-item">
+                        <div class="trending-item-img">
+                            <img src="{% static 'catalog/images/Aurora-Smart-Watch.png'%}" alt="">
+                        </div>
+                        <div class="trending-item-content">
+                            <div class="trending-item-title">Aurora Smart Watch</div>
+                            <div class="trending-item-price">$112.00</div>
+                        </div>
+                        <div class="trending-cart-wishlist-add-btn">
+                            <button class="trending-cart-add-btn">
+                                <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                        stroke="black" />
+                                    <path
+                                        d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                        stroke="black" />
+                                    <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <button class="trending-wishlist-add-btn">
+                                <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                        fill="black" />
+                                </svg>
+                            </button>
+                        </div>
+                    </a>
+                </div>
+                <div class="trending-item-div">
+                    <a href="./pages/product.html" class="trending-item">
+                        <div class="trending-item-img">
+                            <img src="{% static 'catalog/images/Nova-Wireless-Earbuds.png'%}" alt="">
+                        </div>
+                        <div class="trending-item-content">
+                            <div class="trending-item-title">Nova Wireless Earbuds</div>
+                            <div class="trending-item-price">$112.00</div>
+                        </div>
+                        <div class="trending-cart-wishlist-add-btn">
+                            <button class="trending-cart-add-btn">
+                                <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                        stroke="black" />
+                                    <path
+                                        d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                        stroke="black" />
+                                    <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <button class="trending-wishlist-add-btn">
+                                <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                        fill="black" />
+                                </svg>
+                            </button>
+                        </div>
+                    </a>
+                </div>
+                <div class="trending-item-div">
+                    <a href="./pages/product.html" class="trending-item">
+                        <div class="trending-item-img">
+                            <img src="{% static 'catalog/images/PureFlow-Water-Bottle.png'%}" alt="">
+                        </div>
+                        <div class="trending-item-content">
+                            <div class="trending-item-title">PureFlow Water Bottle</div>
+                            <div class="trending-item-price">$112.00</div>
+                        </div>
+                        <div class="trending-cart-wishlist-add-btn">
+                            <button class="trending-cart-add-btn">
+                                <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                        stroke="black" />
+                                    <path
+                                        d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                        stroke="black" />
+                                    <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <button class="trending-wishlist-add-btn">
+                                <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                        fill="black" />
+                                </svg>
+                            </button>
+                        </div>
+                    </a>
+                </div>
+                <div class="trending-item-div">
+                    <a href="./pages/product.html" class="trending-item">
+                        <div class="trending-item-img">
+                            <img src="{% static 'catalog/images/ZenFit-Running-Shoes.png'%}" alt="">
+                        </div>
+                        <div class="trending-item-content">
+                            <div class="trending-item-title">ZenFit Running Shoes</div>
+                            <div class="trending-item-price">$112.00</div>
+                        </div>
+                        <div class="trending-cart-wishlist-add-btn">
+                            <button class="trending-cart-add-btn">
+                                <svg width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="1.4" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.125 27.625C16.1605 27.625 17 26.7855 17 25.75C17 24.7145 16.1605 23.875 15.125 23.875C14.0895 23.875 13.25 24.7145 13.25 25.75C13.25 26.7855 14.0895 27.625 15.125 27.625Z"
+                                        stroke="black" />
+                                    <path
+                                        d="M23.875 27.625C24.9105 27.625 25.75 26.7855 25.75 25.75C25.75 24.7145 24.9105 23.875 23.875 23.875C22.8395 23.875 22 24.7145 22 25.75C22 26.7855 22.8395 27.625 23.875 27.625Z"
+                                        stroke="black" />
+                                    <path d="M7 7H9.5L13.88 20.75H23.875" stroke="black" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M12.905 17.625L10.5 10.125H26.1338C26.2328 10.1249 26.3305 10.1483 26.4188 10.1934C26.507 10.2384 26.5833 10.3038 26.6413 10.3842C26.6993 10.4645 26.7373 10.5575 26.7523 10.6554C26.7673 10.7534 26.7588 10.8535 26.7275 10.9475L24.6438 17.1975C24.6023 17.3219 24.5228 17.4301 24.4165 17.5068C24.3101 17.5836 24.1824 17.6249 24.0513 17.625H12.905Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <button class="trending-wishlist-add-btn">
+                                <svg width="31" height="31" viewBox="0 0 34 34" fill="none" stroke="black"
+                                    stroke-width="0.5" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.24 17.25C8.84461 16.8572 8.53134 16.3897 8.31845 15.8747C8.10556 15.3596 7.99731 14.8073 8 14.25C8 13.1228 8.44777 12.0418 9.2448 11.2448C10.0418 10.4478 11.1228 10 12.25 10C13.83 10 15.21 10.86 15.94 12.14H17.06C17.4311 11.4891 17.9681 10.9481 18.6163 10.5722C19.2645 10.1963 20.0007 9.99886 20.75 10C21.8772 10 22.9582 10.4478 23.7552 11.2448C24.5522 12.0418 25 13.1228 25 14.25C25 15.42 24.5 16.5 23.76 17.25L16.5 24.5L9.24 17.25ZM24.46 17.96C25.41 17 26 15.7 26 14.25C26 12.8576 25.4469 11.5223 24.4623 10.5377C23.4777 9.55314 22.1424 9.00002 20.75 9.00002C19 9.00002 17.45 9.85002 16.5 11.17C16.0151 10.4965 15.3766 9.94834 14.6375 9.57095C13.8984 9.19356 13.0799 8.99784 12.25 9.00002C10.8576 9.00002 9.52226 9.55314 8.53769 10.5377C7.55312 11.5223 7 12.8576 7 14.25C7 15.7 7.59 17 8.54 17.96L16.5 25.92L24.46 17.96Z"
+                                        fill="black" />
+                                </svg>
+                            </button>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- trending section end -->
+
+
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'catalog/js/index.js' %}"></script>
+{% endblock %}
